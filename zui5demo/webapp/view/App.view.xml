@@ -1,0 +1,13 @@
+<mvc:View
+  controllerName="zui5demo.controller.App"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+  <App>
+    <Page title="UI5 ABAP Build Success">
+      <content>
+        <Text text="Build Successful!" />
+        <Button text="Click Me" press=".onPress"/>
+      </content>
+    </Page>
+  </App>
+</mvc:View>
